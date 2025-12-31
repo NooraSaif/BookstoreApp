@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:gravity="center_horizontal"
+    android:background="#FFFFFF">
+    <TextView
+        android:id="@+id/tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="45dp"
+        android:layout_marginBottom="30dp"
+        android:text="Create new account"
+        android:textColor="#2D364C"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+    <EditText
+        android:id="@+id/SingEmail"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginBottom="15dp"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:paddingLeft="10dp" />
+    <EditText
+        android:id="@+id/SingPassword"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginBottom="15dp"
+        android:paddingLeft="10dp"
+        android:inputType="textPassword"
+        android:hint="Password"/>
+    <Button
+        android:id="@+id/SingBtn"
+        android:layout_width="match_parent"
+        android:backgroundTint="#2D364C"
+        android:layout_height="49dp"
+        android:text="Sing up"
+        android:textColor="#FFFFFF"
+        android:textSize="19sp" />
+    <Button
+        android:id="@+id/LoginBtn2"
+        android:layout_width="match_parent"
+        android:backgroundTint="#2D364C"
+        android:layout_height="49dp"
+        android:text="Login"
+        android:textColor="#FFFFFF"
+        android:textSize="19sp" />
+    <ProgressBar
+        android:id="@+id/SProgressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone" />
+</LinearLayout>
